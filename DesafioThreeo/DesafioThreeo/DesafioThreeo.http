@@ -1,0 +1,6 @@
+@DesafioThreeo_HostAddress = http://localhost:5208
+
+GET {{DesafioThreeo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
